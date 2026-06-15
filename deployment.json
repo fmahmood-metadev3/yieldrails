@@ -1,0 +1,43 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "governance": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "agent": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "contracts": {
+    "USDC": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "Vault": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "PolicyManager": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+    "Aave": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+    "Compound": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9"
+  },
+  "constructorArgs": {
+    "USDC": [],
+    "Vault": [
+      "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    ],
+    "PolicyManager": [
+      "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "60000000000",
+      "10000000000",
+      "50000000000",
+      6000
+    ],
+    "Aave": [
+      "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "Aave",
+      480
+    ],
+    "Compound": [
+      "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "Compound",
+      410
+    ]
+  },
+  "policy": {
+    "perActionCap": "60000 USDC",
+    "minIdleBalance": "10000 USDC",
+    "defaultExposureCap": "50000 USDC",
+    "maxConcentrationBps": "60%"
+  }
+}

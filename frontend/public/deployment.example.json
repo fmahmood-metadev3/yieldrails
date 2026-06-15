@@ -1,0 +1,13 @@
+{
+  "network": "arbitrumSepolia",
+  "chainId": 421614,
+  "governance": "0xYourGovernanceAddress",
+  "agent": "0xYourAgentAddress",
+  "contracts": {
+    "USDC": "0x...",
+    "Vault": "0x...",
+    "PolicyManager": "0x...",
+    "Aave": "0x...",
+    "Compound": "0x..."
+  }
+}
